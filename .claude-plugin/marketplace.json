@@ -1,0 +1,16 @@
+{
+  "name": "wlcarden-skills",
+  "description": "Skills for making games and the things in them.",
+  "owner": {
+    "name": "wlcarden",
+    "url": "https://github.com/wlcarden"
+  },
+  "plugins": [
+    {
+      "name": "pixel-art",
+      "source": "./",
+      "description": "For pixel-art games: plan, furnish, light and check rooms in LPC style.",
+      "skills": ["./skills/build-lpc-interiors"]
+    }
+  ]
+}
