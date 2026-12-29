@@ -163,6 +163,8 @@ a candle and a cup; a desk, a stool, papers and a lamp. Then:
 - Leave the south side of a table open or use a low stool there, so people see faces. Vary which side is open.
 - Cluster things of different heights that touch, then leave a gap. Even rows are for places that are formal: pews, a
   library, a bank. Mirror a room for a church or a court, and avoid that anywhere people live.
+- Where a room has several places of one kind, such as stalls, chapels or cells, plan and draw each of them in a round
+  of its own. Copies show.
 - Fill store rooms, put work on counters, and hang things on about half of the back wall. Leave the rest bare.
 - A rug marks one group. A second rug needs a second reason.
 - An empty stretch needs one too: a queue, a dance, a rite, a way.
@@ -181,6 +183,12 @@ How LPC art wants it:
 - Compare every piece with a person. A chair seat comes to the knee, a counter to the chest, a cabinet a little over
   the head. Packs from different artists seldom share one scale.
 - Everything that stands needs its shadow, or it floats.
+- Look twice at what is stacked or heaped, such as sacks, crates and logs. It is often drawn from another angle than
+  the rest, and then it seems to tip over.
+- People can tell what each thing is, and why it is here, at the size of the game. What needs a second look goes,
+  however nice it is.
+- What no pack has, draw yourself, at the scale of the people and in the colors of the rest. First tries come out too
+  big. Look at each enlarged, beside a person.
 
 A club, 27 by 13 with its walls, 164 tiles of floor. The stage is the focal point. The wall between the recesses holds
 the door to the back room, and the nook on the left is for cards.
@@ -295,26 +303,31 @@ const room = layFloor(floor, { x: 7, y: 3, w: 8, h: 3 }, true, "Pavers_Grey"); /
   comes near a corner.
 - Between two floors the wall is at least 2 tiles thick, or 3 rows where one lies above the other. Floors may not touch
   only at a corner. The build stops and says so.
+- Where one floor lies above the other, take 4 rows. With 3 the dark top of the wall has no edge at its lower end, and
+  looks cut off.
 
 ### Placing things
 
 A piece is `{ prefab, x, y }`, with x its leftmost tile and y its lowest row. F is the first row of floor below a wall.
 
-| What                                            | Where                                                 |
-| ----------------------------------------------- | ----------------------------------------------------- |
-| Furniture against the wall                      | y = F                                                 |
-| Pictures, windows and doors two tiles tall      | y = F - 1                                             |
-| Lamps, clocks, mirrors and signs of one tile    | y = F - 2                                             |
-| On a counter, card table or desk, two rows tall | the row above its y, with `on: true`                  |
-| On a round table of one tile                    | its own y, `on: true`, never a candle, lamp or bottle |
-| `tables`: `{ x, y, w, h, cloth? }`, from 2 by 2 | y is the top row. Things go on every row but the last |
-| `rugs`: `{ color, x, y, w, h }`                 | y = F + 1, or F + 2 below furniture at the wall       |
+| What                                              | Where                                                 |
+| ------------------------------------------------- | ----------------------------------------------------- |
+| Furniture against the wall                        | y = F                                                 |
+| Pictures, windows and doors two tiles tall        | y = F - 1                                             |
+| Lamps, clocks, mirrors and signs of one tile      | y = F - 2                                             |
+| On a counter, card table or desk, two rows tall   | the row above its y, with `on: true`                  |
+| On a round table of one tile                      | its own y, `on: true`, never a candle, lamp or bottle |
+| `tables`: `{ x, y, w, h, cloth? }`, from 2 by 2   | y is the top row. Things go on every row but the last |
+| `rugs`: `{ color, x, y, w, h }`                   | y = F + 1, or F + 2 below furniture at the wall       |
+| A flat piece that people walk on, such as a stage | in rows of one tile each, last in `pieces`            |
 
 - A rug shows up to a tile more on every side than its rectangle. Two different rugs need 2 tiles between them. The mat
   at the door comes by itself.
 - `pieces.mts` says which tiles are seats and which way people look there. The letter at the end of a name is no proof:
-  `CHAIR_N` faces right. A seat without an entry is only a picture of one, which is a pity at a bar. Somebody sits down
-  from up to 1.5 tiles away.
+  `CHAIR_N` faces right. A seat without an entry is only a picture of one, which is a pity at a bar. The game offers a
+  seat to whoever looks at it from up to 1.5 tiles away.
+- A flat piece has the class `ground-decal` in `props/regions.json`. A map draws it by its lowest row, over the feet of
+  whoever stands further up on it, so cut a stage into its rows. If they come before what stands on them, the build stops.
 - Light reaches 2 to 3.5 tiles. Rooms are dimmed to about two thirds, a lamp gives at most half of that again, and
   windows give none, so lamps mark places and make no drama.
 - Voices are loud for 3 tiles and gone after 12, measured round walls; a shut door counts for 8. Typed speech carries 8
