@@ -133,8 +133,9 @@ they stand. A smith at an anvil needs less than one in the street.
 | Somebody old      | `heads_human_female_elderly` or white hair, `weapon_polearm_cane`, a long skirt or a cardigan |
 | Somebody well off | `hat_formal_tophat` or `bowler`, `torso_jacket_frock`, one deep color                         |
 
-- **Never choose a part by its name alone.** `hat_cap_leather` is an archer's hat with a red feather. `torso_jacket_trench`
-  comes only in gray. The white jacket is beige. `parts` in the script draws a whole kind with its names.
+- **Never choose a part by its name alone.** `hat_cap_leather` is an archer's hat with a red feather.
+  `torso_jacket_trench` comes only in gray. The white jacket is beige. `parts` in the script draws a whole kind with its
+  names.
 - Hats are nearly all from old times. The bowler, top hat, bonnie and bandanas pass today. There are no caps with a peak
   and no knitted ones: draw them, see below.
 - One sign that is wrong for the job is a story: a clerk with a soldier's boots. Two are a mistake.
@@ -277,8 +278,8 @@ python3 $P piece own/spritesheets/torso/vest --library $L --body female --like t
   color of the skin, covered eyes, hair above a hat, boots over skirts, loose dots, the pairs most alike. It can't see
   whether somebody looks like a smith.
 - What it says about bare legs when people sit is a hint to look, not a fault. Shorts are allowed.
-- `--own` takes a folder of your own pieces, laid out as the library: `spritesheets`, and `sheet_definitions` with a file for
-  each, here `hat_knit.json`. In the library's six shades of one color, a piece gets all the others by itself:
+- `--own` takes a folder of your own pieces, laid out as the library: `spritesheets`, and `sheet_definitions` with a
+  file for each, here `hat_knit.json`. In the library's six shades of one color, a piece gets all the others by itself:
   `{"name": "Knitted cap", "type_name": "hat", "layer_1": {"zPos": 130, "male": "hat/cap/", "female": "hat/cap/"}, "recolors": {"material": "cloth", "palettes": ["ulpc"]}}`
 - `piece` compares a new garment with one of the same cut that is right. "Nothing" for every move is what you want.
 - Most parts are CC BY-SA, OGA-BY or GPL, by more than 70 people. `credits` lists who has to be named for a cast.
