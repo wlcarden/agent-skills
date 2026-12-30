@@ -23,8 +23,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 TILE = 32
-# How tall and wide people are drawn in LPC art, in pixels.
-TALL, WIDE = 49, 22
+# How people are drawn in LPC art, in pixels: how tall with their hair, how wide with their arms, and how wide the head is.
+TALL, WIDE, HEAD = 49, 30, 22
 SHADOW = (42, 23, 34, 120)
 GRASS = (92, 112, 66)
 NIGHT = (0.32, 0.36, 0.55)
@@ -203,9 +203,9 @@ def person(tall=TALL):
     pen = ImageDraw.Draw(figure)
     left, top = (TILE - WIDE) // 2, 2 * TILE - tall
     look = {"fill": "#d8d8e8", "outline": "#2a1722"}
-    pen.rounded_rectangle((left + 5, top + 34, left + WIDE - 6, top + tall - 1), 2, **look)
+    pen.rounded_rectangle((left + 6, top + 34, left + WIDE - 7, top + tall - 1), 2, **look)
     pen.rounded_rectangle((left, top + 19, left + WIDE - 1, top + 37), 5, **look)
-    pen.ellipse((left + 1, top, left + WIDE - 2, top + 21), **look)
+    pen.ellipse((left + (WIDE - HEAD) // 2, top, left + (WIDE + HEAD) // 2 - 1, top + 21), **look)
     return figure
 
 
