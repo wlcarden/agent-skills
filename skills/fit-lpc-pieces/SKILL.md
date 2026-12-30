@@ -26,8 +26,8 @@ The style is LPC: 32 px tiles, seen from the south at about 60 degrees. Three sk
 
 **Measure against people, not tiles.** LPC people are drawn about 49 px tall and 22 to 24 wide. Packs don't share a scale,
 and one pack often has several. Resizing for the tile, two thirds from 48 px to 32, is only a start. In a pack of dock
-things that made barrels 39 px tall and crates 41, up to a grown person's chin. Right were 31 and 30, chosen by eye with the script below. Expect to take off
-another quarter to a third.
+things that made barrels 39 px tall and crates 41, up to a grown person's chin. Right were 31 and 30, chosen by eye with
+the script below. Expect to take off another fifth to a third.
 
 | Thing              | Pixels tall, with its top | Beside a person                           |
 | ------------------ | ------------------------- | ----------------------------------------- |

@@ -14,8 +14,8 @@ This is for tile games with LPC art: 32 px tiles, people one tile wide and about
 tiles, so most of it holds for other top-down art. The last part is for games built on the Manytowns engine.
 
 **What it has been tried on:** city streets, squares, a small park, a village green with a pond, and a wharf. Cliffs,
-rivers to cross, mountains and open wilderness are untested. The last section but two has what others advise for them. Treat
-it as a first guess, and look harder.
+rivers to cross, mountains and open wilderness are untested. What others advise for them has a section of its own below.
+Treat it as a first guess, and look harder.
 
 Three skills go with this one: `build-lpc-buildings` for the fronts along the street, `build-lpc-interiors` for the rooms,
 and `fit-lpc-pieces` for drawing, scaling and coloring a piece.
@@ -93,8 +93,8 @@ Streets have an order that everybody knows without thinking about it:
 
 - People gather at edges, corners and things to lean on, not in the middle of a square. Give the middle one thing, such
   as a fountain, a fire or a statue, and put the seats round it and along the edges.
-- A place to stop has something to sit on, something at one's back, something to watch, and light. Aim for all
-  four. With one it is a bench in a field.
+- A place to stop has something to sit on, something at one's back, something to watch, and light. Aim for all four.
+  With one it is a bench in a field.
 - Set seats in twos and threes that face each other or a view, near a way and not on it. Benches every five tiles in a
   line belong to a railway platform.
 - For talk, offer a small place for two or three, some for five to eight, and one where everybody fits. In a game with
