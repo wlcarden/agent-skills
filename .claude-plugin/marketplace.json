@@ -9,11 +9,14 @@
     {
       "name": "pixel-art",
       "source": "./",
-      "description": "For pixel-art games in LPC style: plan and check rooms, buildings and streets, and make pieces fit.",
+      "description": "For pixel-art games in LPC style: plan and check rooms, buildings, streets and people, find and cut art, and make pieces fit.",
       "skills": [
         "./skills/build-lpc-interiors",
         "./skills/build-lpc-buildings",
         "./skills/build-lpc-outdoors",
+        "./skills/dress-lpc-people",
+        "./skills/pixel-art-scout",
+        "./skills/cut-art-sheets",
         "./skills/fit-lpc-pieces"
       ]
     }

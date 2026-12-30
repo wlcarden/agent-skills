@@ -10,8 +10,9 @@ where the light comes from, how edges are drawn, and which colors there are. One
 can't say why. This skill is for making pieces agree: ones you draw, and ones from packs.
 
 The style is LPC: 32 px tiles, seen from the south at about 60 degrees. Three skills lean on this one:
-`build-lpc-interiors`, `build-lpc-buildings` and `build-lpc-outdoors`. For finding a pack and judging it, use
-`pixel-art-scout` if you have it.
+`build-lpc-interiors`, `build-lpc-buildings` and `build-lpc-outdoors`. To find a pack and judge it, use
+`pixel-art-scout`. To cut a whole sheet and name what is on it, use `cut-art-sheets`. For people and their clothes, use
+`dress-lpc-people`.
 
 ## Order of work
 
@@ -25,9 +26,9 @@ The style is LPC: 32 px tiles, seen from the south at about 60 degrees. Three sk
 ## Scale
 
 **Measure against people, not tiles.** LPC people are 47 px tall, about 49 with hair, 30 wide from the front and 20 from
-the side. Packs don't share a scale, and one pack often has several. Resizing for the tile, two thirds from 48 px to 32, is only a start. In a pack of dock
-things that made barrels 39 px tall and crates 41, up to a grown person's chin. Right were 31 and 30, chosen by eye with
-the script below. Expect to take off another fifth to a third.
+the side. Packs don't share a scale, and one pack often has several. Resizing for the tile, two thirds from 48 px to 32,
+is only a start. In a pack of dock things that made barrels 39 px tall and crates 41, up to a grown person's chin. Right
+were 31 and 30, chosen by eye with the script below. Expect to take off another fifth to a third.
 
 | Thing              | Pixels tall, with its top | Beside a person                           |
 | ------------------ | ------------------------- | ----------------------------------------- |
